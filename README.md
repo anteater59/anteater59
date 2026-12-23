@@ -2,7 +2,7 @@
 
 <img align="center" width="1000" height="400" src="https://i.pinimg.com/736x/df/e1/41/dfe141d650336cd472b628e2f95a3ee6.jpg">
 
-<img align="center" width="1000" height="200" src="https://64.media.tumblr.com/168a568e594b7244940ef4499ebd792c/27109571ee0cba11-31/s2048x3072/491c08d2c80aa0f357898d02773441ef4b9fe59e.pnj">
+<img align="center" width="1000" height="200" src="https://64.media.tumblr.com/8acb11eb4e0f1fcf34f79718b7a9a559/27109571ee0cba11-5b/s2048x3072/00385cab96d263fa5b5eefcc642f13fda13b3c87.pnj">
 
 <img align="left" width="168" height="140" src="https://64.media.tumblr.com/31b5897bce37f563a5413a8a0776a6c2/c1b330cb4ef6ccbd-6a/s100x200/83e34814cdc1509e7757f7fae44c0a15bbd68e67.gif">
 <img align="left" width="168" height="140" src="https://64.media.tumblr.com/863ee91b3b83027d80ea144a32de417c/cdede29c7e8caef1-f6/s100x200/e3b4dff91aaf16bc93c2056469f1c0aa748e1ddb.gif">
